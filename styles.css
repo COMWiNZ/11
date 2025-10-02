@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Kanit", sans-serif;
+  display: flex;
+  justify-content: center;   /* จัดตรงกลางแนวนอน */
+  align-items: flex-start;   /* ชิดบน */
+  background: black;
+}
+
+.container {
+  text-align: center;
+  margin-top: 40px; /* ระยะห่างจากขอบบน */
+}
+
+h1 {
+  font-size: 50px;
+  color: white;
+  margin: 0 0 30px 0; /* ห่างจากปุ่มข้างล่าง */
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* ระยะห่างระหว่างปุ่ม */
+}
+
+button {
+  padding: 14px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.2s ease, transform 0.12s ease;
+}
+
+#normalBtn {
+  background: #4CAF50;
+  color: white;
+}
+#normalBtn:hover {
+  background: #388E3C;
+}
+
+#runBtn {
+  background: #F44336;
+  color: white;
+}
+#runBtn:hover {
+  background: #C62828;
+}

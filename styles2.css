@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+body {
+    background: black;
+    margin: 0; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+}
+
+.video {
+    max-width: 90%; 
+    height: auto;   
+}
+
+.text1 {
+    font-family: "Kanit";
+    font-weight: bold;
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
